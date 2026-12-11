@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Firefly Finbot - Privacy policy</title>
+<style>
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;max-width:680px;margin:48px auto;padding:0 20px;line-height:1.6;color:#1f2328}
+h1{font-size:1.6rem}h2{font-size:1.15rem;margin-top:2em}a{color:#0969da}
+</style>
+</head>
+<body>
+<h1>Privacy policy</h1>
+<p>Effective date: 11 December 2026</p>
+
+<h2>Who uses this app</h2>
+<p>Firefly Finbot is used only by the members of one family on their own Google account. It is not offered to the public.</p>
+
+<h2>Google user data the app accesses</h2>
+<p>The app requests one scope: <code>gmail.readonly</code>. It lists and reads messages under one label that holds bank transaction notifications. It cannot send, change or delete email.</p>
+
+<h2>How the data is used</h2>
+<ul>
+<li>The amount, date, direction and description of each bank transaction are extracted and shown to a family member as a proposal. Nothing is written to the ledger until a family member approves it.</li>
+<li>Before any text leaves the server, account numbers, card numbers, phone numbers and one-time codes are masked. Emails that contain one-time codes are skipped.</li>
+<li>Masked text may be sent to the Google Gemini API, on a paid tier, to read the transaction. It is not used to train models.</li>
+</ul>
+
+<h2>Storage and sharing</h2>
+<ul>
+<li>Email bodies are not stored. The app keeps only the message id, sender address and processing status, to avoid duplicates.</li>
+<li>Approved transactions are stored in the family's own ledger on a private server. Credentials are encrypted on disk.</li>
+<li>Data is not sold, shared with third parties or used for advertising.</li>
+</ul>
+
+<h2>Revoking access</h2>
+<p>Access can be removed at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+
+<h2>Limited Use</h2>
+<p>Use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.</p>
+
+<hr>
+<h2>Tóm tắt tiếng Việt</h2>
+<p>Ứng dụng chỉ đọc email thông báo giao dịch ngân hàng trong một nhãn Gmail của gia đình, không gửi, sửa hay xoá thư. Số tài khoản, số thẻ, số điện thoại và mã OTP được che trước khi gửi Gemini. Không lưu nội dung email, không chia sẻ dữ liệu cho bên thứ ba. Mọi giao dịch chỉ được ghi sổ khi thành viên gia đình duyệt.</p>
+<p><a href="index.html">Home</a></p>
+</body>
+</html>
